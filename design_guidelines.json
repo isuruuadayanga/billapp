@@ -1,0 +1,210 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "FreshFlow POS",
+      "persona": "E1: The Anti-AI Designer",
+      "tone": "Efficient, Fresh, Trustworthy, Appetizing",
+      "theme_strategy": "Light Mode Primary (Archetype 1: Organic & Earthy)",
+      "principles": [
+        "Fusion over Imitation: Mix Retail Warmth with SaaS Precision",
+        "Emotion First: Calmness in the chaos of a rush hour",
+        "Content is King: Product images are the heroes",
+        "Zoom In: Bold focus on prices and item names",
+        "Negative Space: Breathing room for eye-strain reduction"
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold tracking-tight",
+        "h4": "text-xl font-medium",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-normal",
+        "body_sm": "text-sm leading-normal text-muted-foreground",
+        "caption": "text-xs uppercase tracking-wider font-medium text-muted-foreground"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#3F6212",
+          "foreground": "#FFFFFF",
+          "hover": "#36530F",
+          "description": "Deep Sage Green - Represents freshness and organic quality"
+        },
+        "secondary": {
+          "DEFAULT": "#C2410C",
+          "foreground": "#FFFFFF",
+          "hover": "#9A3412",
+          "description": "Burnt Orange - Appetizing accent for alerts and secondary actions"
+        },
+        "background": {
+          "DEFAULT": "#FAFAF9",
+          "paper": "#FFFFFF",
+          "subtle": "#F5F5F4"
+        },
+        "text": {
+          "primary": "#1A1C18",
+          "secondary": "#44403C",
+          "muted": "#78716C"
+        },
+        "border": {
+          "DEFAULT": "#E7E5E4",
+          "focus": "#3F6212"
+        },
+        "status": {
+          "success": "#15803D",
+          "warning": "#EAB308",
+          "error": "#DC2626",
+          "info": "#0369A1"
+        }
+      },
+      "tailwind_config_extension": {
+        "colors": {
+          "sage": {
+            "50": "#f7fee7",
+            "100": "#ecfccb",
+            "200": "#d9f99d",
+            "300": "#bef264",
+            "400": "#a3e635",
+            "500": "#84cc16",
+            "600": "#65a30d",
+            "700": "#4d7c0f",
+            "800": "#3f6212",
+            "900": "#36530f"
+          },
+          "orange": {
+            "50": "#fff7ed",
+            "100": "#ffedd5",
+            "200": "#fed7aa",
+            "300": "#fdba74",
+            "400": "#fb923c",
+            "500": "#f97316",
+            "600": "#ea580c",
+            "700": "#c2410c",
+            "800": "#9a3412",
+            "900": "#7c2d12"
+          }
+        }
+      }
+    },
+    "layout": {
+      "spacing_system": "Generous (2x standard)",
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "grid_strategies": {
+        "pos_layout": {
+          "type": "Split Screen",
+          "left_panel": "w-full md:w-2/3 lg:w-3/4 h-[calc(100vh-4rem)] overflow-y-auto p-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4",
+          "right_panel": "w-full md:w-1/3 lg:w-1/4 h-[calc(100vh-4rem)] border-l bg-white p-6 flex flex-col shadow-xl z-10"
+        },
+        "dashboard_grid": {
+          "type": "Bento Mode B (High Density)",
+          "wrapper": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+          "widgets": {
+            "summary": "col-span-1 bg-white p-6 rounded-xl border shadow-sm",
+            "chart_main": "col-span-2 lg:col-span-3 row-span-2 bg-white p-6 rounded-xl border shadow-sm",
+            "list_feed": "col-span-1 row-span-2 bg-white p-6 rounded-xl border shadow-sm"
+          }
+        }
+      },
+      "surfaces": {
+        "card": "bg-white border border-stone-200 shadow-sm hover:shadow-md transition-all duration-200 rounded-xl",
+        "glass_header": "bg-white/80 backdrop-blur-xl border-b border-stone-200/50 sticky top-0 z-50",
+        "sidebar": "bg-stone-900 text-stone-50 h-screen fixed left-0 top-0 w-64 hidden md:flex flex-col"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-sage-800 text-white hover:bg-sage-900 shadow-lg shadow-sage-900/20 rounded-full px-8 py-3 font-medium transition-transform active:scale-95",
+        "secondary": "bg-white text-stone-900 border border-stone-200 hover:bg-stone-50 hover:border-stone-300 rounded-full px-6 py-2 font-medium",
+        "destructive": "bg-red-50 text-red-600 hover:bg-red-100 border border-red-100 rounded-full px-6 py-2",
+        "ghost": "hover:bg-stone-100 text-stone-600 hover:text-stone-900 rounded-lg px-4 py-2"
+      },
+      "inputs": {
+        "default": "bg-white border-stone-200 focus:border-sage-600 focus:ring-2 focus:ring-sage-100 rounded-lg h-11 px-4 transition-all",
+        "search": "pl-10 bg-stone-50 border-transparent focus:bg-white focus:border-sage-600 rounded-full"
+      },
+      "cards": {
+        "product": {
+          "wrapper": "group relative bg-white rounded-2xl border border-stone-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer",
+          "image": "aspect-square w-full object-cover bg-stone-100 group-hover:scale-105 transition-transform duration-500",
+          "content": "p-4",
+          "title": "font-semibold text-stone-900 truncate",
+          "price": "text-sage-700 font-bold text-lg",
+          "add_btn": "absolute bottom-4 right-4 bg-white text-stone-900 p-2 rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0"
+        }
+      }
+    },
+    "assets": {
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px for elegance, 2px for active states"
+      },
+      "images": {
+        "bakery_display": "https://images.unsplash.com/photo-1736520537688-1f1f06b71605?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGJha2VyeSUyMGJyZWFkJTIwY3JvaXNzYW50JTIwY2FrZSUyMGRpc3BsYXl8ZW58MHx8fHwxNzY4MjkwNzQzfDA&ixlib=rb-4.1.0&q=85",
+        "bread_rack": "https://images.unsplash.com/photo-1730626649586-cd12ba5f6c02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMGJha2VyeSUyMGJyZWFkJTIwY3JvaXNzYW50JTIwY2FrZSUyMGRpc3BsYXl8ZW58MHx8fHwxNzY4MjkwNzQzfDA&ixlib=rb-4.1.0&q=85",
+        "french_bread": "https://images.unsplash.com/photo-1628697639527-e370a51de205?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMGJha2VyeSUyMGJyZWFkJTIwY3JvaXNzYW50JTIwY2FrZSUyMGRpc3BsYXl8ZW58MHx8fHwxNzY4MjkwNzQzfDA&ixlib=rb-4.1.0&q=85",
+        "cheese_display": "https://images.unsplash.com/photo-1714658367743-87400a376b1f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMGJha2VyeSUyMGJyZWFkJTIwY3JvaXNzYW50JTIwY2FrZSUyMGRpc3BsYXl8ZW58MHx8fHwxNzY4MjkwNzQzfDA&ixlib=rb-4.1.0&q=85",
+        "placeholders": {
+          "vegetables": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1000",
+          "fruits": "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=1000",
+          "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200"
+        }
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-300 ease-out",
+      "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+      "active_press": "active:scale-95",
+      "page_enter": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "exit": { "opacity": 0, "y": -20 }
+      }
+    },
+    "accessibility": {
+      "contrast_check": "Ensure text is #1A1C18 on #FAFAF9 background (14.5:1 ratio)",
+      "focus_states": "focus:ring-2 focus:ring-sage-600 focus:ring-offset-2",
+      "aria_labels": "Required for all icon-only buttons"
+    },
+    "universal_guidelines": [
+      "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+      "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+      "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+      "Create depth through layered design elements with z-index hierarchy",
+      "Use glass-morphism effects with backdrop filters (12-24px blur)",
+      "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+      "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+      "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+      "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+      "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+      "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+      "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+      "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+      "Prioritize using pre-existing components from src/components/ui when applicable",
+      "Create new components that match the style and conventions of existing components when needed",
+      "Examine existing components to understand the project's component patterns before creating new ones",
+      "Components MUST use named exports (export const ComponentName = ...)",
+      "Pages MUST use default exports (export default function PageName() {...})",
+      "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+    ],
+    "instructions_to_main_agent": [
+      "Implement the 'FreshFlow' design system strictly.",
+      "Use the provided color palette (Sage Green & Burnt Orange) to break the generic SaaS look.",
+      "Ensure the POS interface is split-screen: Left for items (Grid), Right for Cart (Fixed).",
+      "Use 'Outfit' font for all headings to give a retail/brand feel.",
+      "Add 'data-testid' to all interactive elements.",
+      "For the 'Cash Only' constraint, ensure the checkout modal is simple: Total Amount -> Cash Received Input -> Change Calculation -> Confirm.",
+      "Use the provided Unsplash images for the product grid demo data."
+    ]
+  }
+}
